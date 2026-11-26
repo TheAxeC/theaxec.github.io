@@ -308,6 +308,7 @@ grants:
       status: Submitted, decision pending
       about: |
         Funder: NWO, Veni scheme (pre-proposal)
+      hide: true
     - title: "Before the tumour: an interpretable pre-lesional field trajectory that anticipates lesion emergence in the cirrhotic liver"
       url: ""
       duration: "2026"
