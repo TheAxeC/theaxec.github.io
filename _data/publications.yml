@@ -176,7 +176,7 @@ papers-in-review:
       abstract: ""
 papers-in-preparation:
   papers:
-    - authors: Axel Faes*, Jasper van Leengoed*, Maryam Amir Haeri, Donald Bouman, Stephanie van den Berg, Maureen Guichelaar
+    - authors: Jasper van Leengoed*, Axel Faes*, Maryam Amir Haeri, Donald Bouman, Stephanie van den Berg, Maureen Guichelaar
       title: Prediction of hepatocellular carcinoma three years ahead from surveillance MRI of the liver parenchyma
       order: first
       program:
@@ -232,6 +232,39 @@ papers-in-preparation:
       pub_pre: ""
       pub_post: (In preparation)
       pub_date: 2025
+      url: ""
+      abstract: ""
+    - authors: Axel Faes, Pieter Vandervoort, Liesbet Peeters
+      title: A Repeat-Stable, Within-Age Discriminative Score for Hidden Atrial Fibrillation from Sinus-Rhythm ECGs
+      order: first
+      program:
+        - ecg
+      book: npj Digital Medicine
+      pub_pre: ""
+      pub_post: (In preparation)
+      pub_date: 2026
+      url: ""
+      abstract: ""
+    - authors: Brecht Heeren, Axel Faes
+      title: Federated ECG classification when hospitals assess different diagnoses
+      order: senior
+      program:
+        - federated
+        - ecg
+      book: IEEE Journal of Biomedical and Health Informatics
+      pub_pre: ""
+      pub_post: (In preparation)
+      url: ""
+      abstract: ""
+    - authors: Brecht Heeren, Axel Faes
+      title: Federated ECG classification at a hospital that took no part in training
+      order: senior
+      program:
+        - federated
+        - ecg
+      book: Journal of Biomedical Informatics
+      pub_pre: ""
+      pub_post: (In preparation)
       url: ""
       abstract: ""
 journal:
