@@ -10,3 +10,8 @@ links: []
 tags: [personal, website, tex]
 repository:
   url: "https://github.com/TheAxeC/theaxec.github.io"
+code_availability:
+  status: deposited
+  url: "https://github.com/TheAxeC/theaxec.github.io"
+reproduced:
+  status: none
