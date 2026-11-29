@@ -14,6 +14,7 @@ papers-in-review:
       url: ""
       links:
         Preprint: https://arxiv.org/abs/2606.23500
+        Code: https://github.com/UHasselt-BiomedicalDataSciences/federated-learning-toolkit
       abstract: ""
     - authors: Ward Ceyssens, Axel Faes
       title: Behavior-Supervised Alignment for Cross-Subject Neural Decoding across Non-Corresponding Electrode Grids
@@ -186,6 +187,8 @@ papers-in-preparation:
       pub_post: (In preparation)
       pub_date: 2026
       url: ""
+      links:
+        Code: https://github.com/TheAxeC/clinical-hccnet
     - authors: Axel Faes, Maryam Amir Haeri
       title: Gauge-Aware Conformal Prediction for Block-Term Tensor Factors
       order: first
@@ -244,6 +247,8 @@ papers-in-preparation:
       pub_post: (In preparation)
       pub_date: 2026
       url: ""
+      links:
+        Code: https://github.com/TheAxeC/ecg-af-stable-score
       abstract: ""
     - authors: Brecht Heeren, Axel Faes
       title: Federated ECG classification when hospitals assess different diagnoses
@@ -255,6 +260,8 @@ papers-in-preparation:
       pub_pre: ""
       pub_post: (In preparation)
       url: ""
+      links:
+        Code: https://github.com/TheAxeC/fed-ecg-annotation-model
       abstract: ""
     - authors: Brecht Heeren, Axel Faes
       title: Federated ECG classification at a hospital that took no part in training
@@ -266,6 +273,8 @@ papers-in-preparation:
       pub_pre: ""
       pub_post: (In preparation)
       url: ""
+      links:
+        Code: https://github.com/TheAxeC/fed-ecg-unseen-hospital
       abstract: ""
 journal:
   papers:
