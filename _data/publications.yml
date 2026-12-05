@@ -238,7 +238,7 @@ papers-in-preparation:
       url: ""
       abstract: ""
     - authors: Axel Faes, Pieter Vandervoort, Liesbet Peeters
-      title: A Repeat-Stable, Within-Age Discriminative Score for Hidden Atrial Fibrillation from Sinus-Rhythm ECGs
+      title: A training objective that stabilises atrial fibrillation risk scores between repeat sinus rhythm electrocardiograms
       order: first
       program:
         - ecg
