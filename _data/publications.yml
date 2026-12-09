@@ -51,7 +51,7 @@ papers-in-review:
       program:
         - tensor
         - ecg
-      book: Biomedical Signal Processing and Control
+      book: Physiological Measurement
       pub_pre: "Submitted to "
       pub_post: (Under review)
       pub_date: 2026
@@ -177,7 +177,7 @@ papers-in-review:
       abstract: ""
 papers-in-preparation:
   papers:
-    - authors: Jasper van Leengoed*, Axel Faes*, Maryam Amir Haeri, Donald Bouman, Stephanie van den Berg, Maureen Guichelaar
+    - authors: Axel Faes*, Jasper van Leengoed*, Maryam Amir Haeri, Donald Bouman, Stephanie van den Berg, Maureen Guichelaar
       title: Prediction of hepatocellular carcinoma three years ahead from surveillance MRI of the liver parenchyma
       order: first
       program:
