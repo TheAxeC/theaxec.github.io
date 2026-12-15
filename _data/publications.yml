@@ -75,7 +75,7 @@ papers-in-review:
         Supplementary: /publications/preprint/meseret-cirrhosis-supplementary.pdf
         Code: https://github.com/TheAxeC/cirrhosis-competing-risks
     - authors: Dries Cornelissen, Axel Faes
-      title: "An interpretable tensor model for identifying atrial fibrillation in sinus-rhythm ECG: block-term tensor regression on PTB-XL, benchmarked against deep and foundation models"
+      title: "An interpretable tensor model for identifying atrial fibrillation in sinus-rhythm ECG: block-term tensor regression on PTB-XL"
       order: senior
       program:
         - tensor
